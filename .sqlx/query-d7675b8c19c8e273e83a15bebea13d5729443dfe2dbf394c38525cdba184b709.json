@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "DELETE FROM friendships WHERE user_from = $1 AND user_to = $2",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "d7675b8c19c8e273e83a15bebea13d5729443dfe2dbf394c38525cdba184b709"
+}

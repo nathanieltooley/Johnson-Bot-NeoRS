@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            REPLACE INTO friendships(user_from, user_to, relation_type) VALUES ($1, $2, $3)\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 3
+    },
+    "nullable": []
+  },
+  "hash": "98fc08ad8d4dfd8c019f7f3cd16beaac364584b4ddc981590578dc36f3467e79"
+}

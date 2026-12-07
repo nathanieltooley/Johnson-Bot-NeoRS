@@ -1,0 +1,32 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                SELECT * FROM friendships WHERE user_to = $1\n            ",
+  "describe": {
+    "columns": [
+      {
+        "name": "user_from",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "user_to",
+        "ordinal": 1,
+        "type_info": "Integer"
+      },
+      {
+        "name": "relation_type",
+        "ordinal": 2,
+        "type_info": "Integer"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "dc89f080de06158215447e03a7d4db94d1a2ee2730c1712aae2ec4dccadc274d"
+}

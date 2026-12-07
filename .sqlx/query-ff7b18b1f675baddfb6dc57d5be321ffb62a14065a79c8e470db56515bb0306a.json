@@ -1,6 +1,6 @@
 {
   "db_name": "SQLite",
-  "query": "insert or ignore into users (name, id, vbucks, exp) values($1, $2, $3, $4) returning *",
+  "query": "INSERT or IGNORE into users (name, id, vbucks, exp) values($1, $2, $3, $4) returning *",
   "describe": {
     "columns": [
       {
@@ -34,5 +34,5 @@
       false
     ]
   },
-  "hash": "1c6b39d4be4d655a7e8285018517a18ca017469269aa96cc52a9ae95a49a551d"
+  "hash": "ff7b18b1f675baddfb6dc57d5be321ffb62a14065a79c8e470db56515bb0306a"
 }

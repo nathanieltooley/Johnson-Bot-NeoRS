@@ -12,6 +12,11 @@
         "name": "welcome_role_id",
         "ordinal": 1,
         "type_info": "Integer"
+      },
+      {
+        "name": "error_channel_id",
+        "ordinal": 2,
+        "type_info": "Integer"
       }
     ],
     "parameters": {
@@ -19,6 +24,7 @@
     },
     "nullable": [
       false,
+      true,
       true
     ]
   },

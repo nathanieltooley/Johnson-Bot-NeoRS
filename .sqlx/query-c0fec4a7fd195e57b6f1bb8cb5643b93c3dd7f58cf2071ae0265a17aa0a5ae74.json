@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            INSERT INTO server_config(id, error_channel_id)\n            VALUES ($1, $2)\n            ON CONFLICT(id)\n            DO\n                UPDATE SET error_channel_id = $2\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "c0fec4a7fd195e57b6f1bb8cb5643b93c3dd7f58cf2071ae0265a17aa0a5ae74"
+}
