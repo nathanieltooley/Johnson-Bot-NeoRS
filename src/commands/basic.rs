@@ -1,6 +1,5 @@
 #![allow(clippy::derived_hash_with_manual_eq)]
 use crate::{
-    built_info,
     custom_types::command::{Context, Error},
     utils::message::embed::base_embed,
 };
@@ -61,7 +60,7 @@ pub async fn version(
     ctx: Context<'_>,
     #[description = "Tell the whole world?"] annoy_others: bool,
 ) -> Result<(), Error> {
-    let version_embed = base_embed().title(built_info::GIT_VERSION.unwrap().to_owned());
+    let version_embed = base_embed().title(crate::VERSION.to_owned());
     ctx.send(
         CreateReply::default()
             .embed(version_embed)

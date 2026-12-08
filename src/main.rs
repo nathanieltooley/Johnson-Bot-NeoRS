@@ -21,9 +21,7 @@ use custom_types::command::{Data, Error, KeywordResponse, PartialData, SerenityC
 
 use crate::custom_types::command::FriendInfo;
 
-mod built_info {
-    include!(concat!(env!("OUT_DIR"), "/built.rs"));
-}
+static VERSION: &str = "1.0.0";
 
 #[allow(dead_code)]
 enum CommandRegistering {
@@ -62,27 +60,8 @@ impl CommandRegistering {
 async fn main() {
     // Init logging
     logging::log_init();
-    let d_env_result = dotenvy::dotenv();
 
-    if let Err(err) = d_env_result {
-        match err {
-            dotenvy::Error::Io(io_error) => match io_error.kind() {
-                std::io::ErrorKind::NotFound => {
-                    info!("could not find .env file . . . skipping")
-                }
-                _ => {
-                    error!("io error during .env check: {}", io_error)
-                }
-            },
-            _ => {
-                error!("error occurred during .env check: {}", err)
-            }
-        }
-    }
-
-    let version = built_info::GIT_VERSION.unwrap();
-
-    info!("Loading Johnson Bot v{version}");
+    info!("Loading Johnson Bot v{VERSION}");
 
     // Configuration
     let token =
